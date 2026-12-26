@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "updated": "2026-12-26",
+  "addons": [
+    {"name": "short_links", "title": "تقصير الروابط", "desc": "يقرأ أي رابط طويل باسم رابط بدل حروف كثيرة", "file": "addons/short_links.py"},
+    {"name": "click_beep", "title": "نغمة مع كل تفعيل", "desc": "نغمة قصيرة كل ما تفعّل عنصر", "file": "addons/click_beep.py"},
+    {"name": "app_announce", "title": "اسم التطبيق عند التغيير", "desc": "ينطق اسم التطبيق لما تتنقل بين التطبيقات", "file": "addons/app_announce.py"}
+  ],
+  "sounds": [
+    {"name": "focus", "title": "نقرة تنقل", "desc": "نغمة قصيرة عند التنقل بين العناصر", "file": "sounds/focus.wav"},
+    {"name": "click", "title": "نقرة تفعيل", "desc": "نغمة عند تفعيل عنصر", "file": "sounds/click.wav"},
+    {"name": "error", "title": "صوت حد القائمة", "desc": "نغمة أوضح لما توصل لآخر القائمة", "file": "sounds/error.wav"},
+    {"name": "window", "title": "نغمة تغيير الشاشة", "desc": "نغمتان قصيرتان عند فتح شاشة جديدة", "file": "sounds/window.wav"}
+  ]
+}
